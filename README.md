@@ -1,0 +1,1 @@
+# mate-in-1-puzzles
